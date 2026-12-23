@@ -5,8 +5,7 @@ Attribution-NonCommercial-ShareAlike 3.0 Unported license (`LICENSE.txt`,
 https://creativecommons.org/licenses/by-nc-sa/3.0/).
 
 These are the 293×567 px files Ben-Dov released under that license, exactly as downloaded: not
-cropped, recompressed or renamed. They are the source for the upscaled cards in `art/cbd/`
-.
+cropped, recompressed or renamed. They are the source for the upscaled cards in `art/cbd/`.
 
 ## Source
 

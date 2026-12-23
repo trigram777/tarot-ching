@@ -21,21 +21,22 @@ retouching, recolouring or redrawing. They are shared under the same license as 
 - `manifest.json`: for each file its sha256 and size, the scan it was made from (with that
   file's sha256) and what it shows; and how it was made.
 - `masters/`: the lossless masters the WebP files are made from. Not in git: a GPU upscale isn't
-  bit-for-bit repeatable across drivers, so they are kept by the nightly backup (`BACKUPS.md`).
+  bit-for-bit repeatable across drivers, so a new run's differ slightly from these files' own.
 - The title card (`original/z01.jpg`) isn't upscaled: the app gives the credit itself.
-- `python3 art/deck.py` publishes the 79 4x files on the site, one file a card, at
-  hepteract.com/tarot-ching/deck/, with this credit and license.
+- The 79 4x files are on the site too, one file a card, at
+  [hepteract.com/tarot-ching/deck/](https://hepteract.com/tarot-ching/deck/), with this credit and
+  license.
 
 ## How they were made
 
 `python3 art/upscale.py` (from the repo root): waifu2x (nihui's ncnn-Vulkan build, 20250915,
 checked against its published sha256), the cunet model, 4x, light denoise (`-n 1`); then
-ImageMagick, WebP quality 90 with sharp YUV. Chosen by CLC on 13 Dec after a trial of six upscalers
-(`DESIGN.md`, "The upscaler trial"). `uv run art/check_cards.py` checks every card against its
-scan: colour (ΔE2000 on the flat colour, mean 0.31, at most 1.0) and contact sheets of the
-whole cards and the printed names, which were looked over card by card.
+ImageMagick, WebP quality 90 with sharp YUV. Chosen after a trial of six upscalers.
+`uv run art/check_cards.py` checks every card against its scan: colour (ΔE2000 on the flat colour,
+mean 0.31, at most 1.0) and contact sheets of the whole cards and the printed names, which were
+looked over card by card.
 
 `python3 art/halve.py` makes `half/` from the masters (ImageMagick `-scale 50%`, then the same
 WebP settings), the same bytes on every run. `uv run art/check_cards.py --half` checks them the
-same way (13 Dec): on the flat colour the 2x files are within ΔE2000 0.70 of the scan (mean
+same way: on the flat colour the 2x files are within ΔE2000 0.70 of the scan (mean
 0.15); only the back stands out, as at 4x; and every printed name reads letter for letter.

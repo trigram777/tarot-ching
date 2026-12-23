@@ -13,7 +13,7 @@
     "model": "cunet",
     "scale": 4,
     "noise": 1,
-    "master": "WebP lossless, art/cbd/masters/ (not in git; in the nightly backup)",
+    "master": "WebP lossless, art/cbd/masters/ (not in git)",
     "app": "WebP quality 90, sharp YUV, from the master"
   },
   "size_px": [
