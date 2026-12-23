@@ -7,12 +7,14 @@ is a port of the Python one in `../engine/`, which is the spec, and its tests ch
 ## Building it
 
 The release is built with Flutter 3.50.3, a JDK 21 and the Android SDK (platform 36). That Flutter
-is pinned as the submodule `.flutter`; any other copy of the same version does as well.
+is pinned as the submodule `.flutter`; any other copy of the same version does as well. It must be
+on a branch named `stable`: on any other, Flutter turns on features that change the APK.
 
 ```bash
 git clone https://github.com/trigram777/tarot-ching
 cd tarot-ching
-git submodule update --init .flutter      # or use your own Flutter 3.50.3
+git submodule update --init .flutter      # or use your own Flutter 3.50.3, from its stable channel
+git -C .flutter checkout -B stable        # Flutter reads its channel from the branch's name
 cd app
 ../.flutter/bin/flutter test              # the tests, the engine's included
 ../.flutter/bin/flutter build apk --release
