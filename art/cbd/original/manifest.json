@@ -1,0 +1,874 @@
+{
+ "title": "CBD Tarot de Marseille",
+ "author": "Dr. Yoav Ben-Dov",
+ "site": "https://www.cbdtarot.com",
+ "credit": "CBD Tarot de Marseille by Dr. Yoav Ben-Dov, www.cbdtarot.com",
+ "license": "CC BY-NC-SA 3.0 Unported",
+ "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+ "license_terms_page": "https://cbdtarot.com/about/share-and-use/",
+ "download_page": "https://cbdtarot.com/download/",
+ "source_zip": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+ "source_zip_sha256": "b56be2f6ba52759600f3a88486be21ae708c31e36ede27ee9dedd58de6261234",
+ "source_zip_last_modified": "2022-05-09T18:24:37Z",
+ "retrieved": "2026-12-13",
+ "size_px": [
+  293,
+  567
+ ],
+ "files": [
+  {
+   "file": "a01.jpg",
+   "sha256": "598027cb3eb4cd4f5fefaf9170e663cf70de5e2af1e4ab1cf7f34df9a69720f3",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a01.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "I"
+   }
+  },
+  {
+   "file": "a02.jpg",
+   "sha256": "2ade3cd50f7afc99406352716316a9c41599f75bd7ff0a2ecf05457e58561e13",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a02.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "II"
+   }
+  },
+  {
+   "file": "a03.jpg",
+   "sha256": "a67179b6daf45e8f011453a7741913c0bdef1d9f340581f1501c0f6a52696d5b",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a03.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "III"
+   }
+  },
+  {
+   "file": "a04.jpg",
+   "sha256": "d63f3aa514efc51cb4a4dcd23da648d2082a2cbe78a775eb8b6b9ca9cea36312",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a04.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "IIII"
+   }
+  },
+  {
+   "file": "a05.jpg",
+   "sha256": "7e6ba3419baf12546dc049fd2057e873a3d880f8a99b390aca93b24cf40cc826",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a05.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "V"
+   }
+  },
+  {
+   "file": "a06.jpg",
+   "sha256": "9479c8a69f00a942b10ffe131d9108a0cb8b8fe0cde2c7fcbbc150aefa0ccad2",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a06.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "VI"
+   }
+  },
+  {
+   "file": "a07.jpg",
+   "sha256": "343fcff60f44b728699b9c288e1625a25e68a97b59744535a00f6b5c0256c7d0",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a07.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "VII"
+   }
+  },
+  {
+   "file": "a08.jpg",
+   "sha256": "701820cba34618d36baaeee11c9280d8e993c9b9d234b750d65f0612f51d89d2",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a08.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "VIII"
+   }
+  },
+  {
+   "file": "a09.jpg",
+   "sha256": "3055efe5561e57bd87ba6849d6b74c17e2fd5348520c866f5d33dccd5ed904dc",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a09.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "VIIII"
+   }
+  },
+  {
+   "file": "a10.jpg",
+   "sha256": "242a8f828a4131f46b1dff8e55ee1be27f5d855c64bcd8e8d3f2cbbd34feb91c",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a10.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "X"
+   }
+  },
+  {
+   "file": "a11.jpg",
+   "sha256": "45a2f8263b299eb36dfd2e5d74dbaf7945f6cf7b8bfe71a40646604d292537c9",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a11.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XI"
+   }
+  },
+  {
+   "file": "a12.jpg",
+   "sha256": "6b7c91fd56163c9cd6f7cbf4b95f238944a367b45334271abb0a41e818a09b4d",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a12.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XII"
+   }
+  },
+  {
+   "file": "a13.jpg",
+   "sha256": "9c79622dbcfd10028f21f9b2c8ab5d54f48adf0572f269114d00c4bef870384d",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a13.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XIII"
+   }
+  },
+  {
+   "file": "a14.jpg",
+   "sha256": "fc5086a5f4e20d6db18cafc11aba7bae21bd034e620434add641d3b690e3245e",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a14.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XIIII"
+   }
+  },
+  {
+   "file": "a15.jpg",
+   "sha256": "c04583eb753e8344db8128b6aa0b0cf935eadb5b197897981c3439f8d8c8331c",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a15.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XV"
+   }
+  },
+  {
+   "file": "a16.jpg",
+   "sha256": "cf4ef7adba411ec028a85d0c9b74e909916d5bd113f6ca678d13bba336056648",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a16.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XVI"
+   }
+  },
+  {
+   "file": "a17.jpg",
+   "sha256": "8854b5d498a0fbbbecefd33d44d7785a92dc70fff7c4380bba7f6eb55d475dae",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a17.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XVII"
+   }
+  },
+  {
+   "file": "a18.jpg",
+   "sha256": "64d1eac2805674770bf9d30be908ed6e1a0d2ddf58f79efe37bfc8d75eb8554f",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a18.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XVIII"
+   }
+  },
+  {
+   "file": "a19.jpg",
+   "sha256": "d0fad133b1d40258246011bc9fd74dd593411236bd6137438aeb9c3b23616acb",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a19.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XVIIII"
+   }
+  },
+  {
+   "file": "a20.jpg",
+   "sha256": "d02cf36c9dc14301e9df1cf880a2f237edb35ee9e913940c1d95c0ef7210592e",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a20.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XX"
+   }
+  },
+  {
+   "file": "a21.jpg",
+   "sha256": "a5d40e54f5758c9110b2c0dfb31d6b607906bd57db806194a15cea35ef082901",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a21.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": "XXI"
+   }
+  },
+  {
+   "file": "a22.jpg",
+   "sha256": "b23523f5bc97b1d293447d116d78e394601297ae03a97d8fd74ab9ef371be640",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/a22.jpg",
+   "depicts": {
+    "arcana": "major",
+    "numeral": null
+   }
+  },
+  {
+   "file": "b01.jpg",
+   "sha256": "b4bf5f036c9c134364fcaa0c0abf3095233ddeb2c4db6360ba6eded7d94c9238",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b01.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "As"
+   }
+  },
+  {
+   "file": "b02.jpg",
+   "sha256": "8574f2ebeccd49c451f0302d44df9910e6e25cc57de522960a3283ae54ddec56",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b02.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Deux"
+   }
+  },
+  {
+   "file": "b03.jpg",
+   "sha256": "ea0e09a2d6866c93f25aa57a2bd42ef682c771804ed0bd86da1e51a5519e73ac",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b03.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Trois"
+   }
+  },
+  {
+   "file": "b04.jpg",
+   "sha256": "fc3a73afdafd5c1736a2e02b995475c813845e0da96f431424c62fdb6e0dce11",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b04.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Quatre"
+   }
+  },
+  {
+   "file": "b05.jpg",
+   "sha256": "963531b69bc5fe58f5ce1eb2736b5118cbb41ef2fd805bbf7bcb6139de764a63",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b05.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Cinq"
+   }
+  },
+  {
+   "file": "b06.jpg",
+   "sha256": "a0313724790deb75e95e957fe2694f320a841ee2572ea0cb1a46d4810c85e3ae",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b06.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Six"
+   }
+  },
+  {
+   "file": "b07.jpg",
+   "sha256": "b44b92b2e712a177ae47dca30b11476277fa3608c6202167e51ab442d7487dc5",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b07.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Sept"
+   }
+  },
+  {
+   "file": "b08.jpg",
+   "sha256": "a98806124b4f760c4083319c29c120aea9137bcb44fabd01c0012c888b8d6970",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b08.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Huit"
+   }
+  },
+  {
+   "file": "b09.jpg",
+   "sha256": "3c4125e5ed2c7b7a24afe6fdddbcbf36fed93ef15ebb77a26057061a6ecc122b",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b09.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Neuf"
+   }
+  },
+  {
+   "file": "b10.jpg",
+   "sha256": "3fdb208fa2a61460d3699d640c39614707ad6049a7529627b5476d4115662bcc",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b10.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Dix"
+   }
+  },
+  {
+   "file": "b11.jpg",
+   "sha256": "160aa95dee61490615254fffd1b29399bc1b8c268b13017b84d73febb4b2c691",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b11.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Valet"
+   }
+  },
+  {
+   "file": "b12.jpg",
+   "sha256": "3690d1d5c63c661e22c57fbf62f71039e1123c77dacde0c222256896bdf69af0",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b12.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Cavalier"
+   }
+  },
+  {
+   "file": "b13.jpg",
+   "sha256": "fb4651a2e23d4d5750b0e4559c4245ec1df7be76c6b3d697dee9d8ead9f3b883",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b13.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Reine"
+   }
+  },
+  {
+   "file": "b14.jpg",
+   "sha256": "4a09e7da80df44cd44058e5accf5fbd664233ce23921b99faa625ad45d3f2a39",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/b14.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Bâtons",
+    "rank": "Roi"
+   }
+  },
+  {
+   "file": "c01.jpg",
+   "sha256": "91b76736f064ecdc477adfc699e1443ac4779acc1fadb32bf7595a2ce8a0e54d",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c01.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "As"
+   }
+  },
+  {
+   "file": "c02.jpg",
+   "sha256": "07f93d19395e7f6abf694a9f1432479ed0f3bb8f9b2e5f42f93049afd386ba4a",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c02.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Deux"
+   }
+  },
+  {
+   "file": "c03.jpg",
+   "sha256": "daf423ab9063f592e6626f3a7e677f0efb569b1534b600aa147b3cc561f8145d",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c03.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Trois"
+   }
+  },
+  {
+   "file": "c04.jpg",
+   "sha256": "5a575a17aa9292dd79725d7125c0efddce14ddc9e4503cde666419d77ba540f3",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c04.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Quatre"
+   }
+  },
+  {
+   "file": "c05.jpg",
+   "sha256": "458080199f13261fb329f86fcc96010fdb2ee4fb81af154928b33764df4e5dae",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c05.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Cinq"
+   }
+  },
+  {
+   "file": "c06.jpg",
+   "sha256": "324e59c76b0785bf40ab4ff12b06e144e4a65d5aaa0deab88d042acb4635f825",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c06.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Six"
+   }
+  },
+  {
+   "file": "c07.jpg",
+   "sha256": "20b744a760bb073305188d74488c4ffa732df7a12b3b2ce2797746f0832f9f8b",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c07.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Sept"
+   }
+  },
+  {
+   "file": "c08.jpg",
+   "sha256": "3891476c6dd812f7e9e925cef32a7f4e94958dcefd2934e7a1e526a69a5a1d76",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c08.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Huit"
+   }
+  },
+  {
+   "file": "c09.jpg",
+   "sha256": "d68e859c2e4c03667969af91c243a14cd128f35fed35e36a314c0202229a14bc",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c09.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Neuf"
+   }
+  },
+  {
+   "file": "c10.jpg",
+   "sha256": "37f04c05957b7227974e66086b77ccc6867ee2e530d30d6614efc2865128ebe8",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c10.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Dix"
+   }
+  },
+  {
+   "file": "c11.jpg",
+   "sha256": "4fb919fa35b39a4f108e1c1c6dabca9a86e36f6567b01991379c68dd6122f63d",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c11.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Valet"
+   }
+  },
+  {
+   "file": "c12.jpg",
+   "sha256": "ba418957200da0fc8a66280fe5cb9d0db0fa30fc436ea08d76911ae6dc1df3cf",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c12.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Cavalier"
+   }
+  },
+  {
+   "file": "c13.jpg",
+   "sha256": "4d761dc554474b473a38e07cce94235b9f55ddaf699133f541e123b0d2385070",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c13.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Reine"
+   }
+  },
+  {
+   "file": "c14.jpg",
+   "sha256": "010cfe4990e1caaa85c449db4b0b407d0924b58013fcf89c41efff5a3e5e2998",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/c14.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Coupes",
+    "rank": "Roi"
+   }
+  },
+  {
+   "file": "cardback.jpg",
+   "sha256": "f5421d829e424813f8fc6bf85d5e6db2ac99d6583ea137417fd905270251680b",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "cardback.jpg",
+   "depicts": {
+    "extra": "card back"
+   }
+  },
+  {
+   "file": "d01.jpg",
+   "sha256": "61900d33524bf35ad5f2f97517a2fcd74e69c040f2d58a336f58654ec8196b5b",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d01.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "As"
+   }
+  },
+  {
+   "file": "d02.jpg",
+   "sha256": "b9bad09070fbd3b631d18698f209fdcb8c4c5936e11400e028aa26040201ad6a",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d02.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Deux"
+   }
+  },
+  {
+   "file": "d03.jpg",
+   "sha256": "8d980995e228b59d247a8d53fdb774bf0974004e72693d661f946f0f478b1d80",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d03.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Trois"
+   }
+  },
+  {
+   "file": "d04.jpg",
+   "sha256": "55fe2fd72cedbfed91e22b1025130d7d192b491739873c13de95abe7c1f5fe7a",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d04.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Quatre"
+   }
+  },
+  {
+   "file": "d05.jpg",
+   "sha256": "a8e62779ad39455253725d4d60bffb5cc8b4b755e190f88ee1f0939ab895bfff",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d05.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Cinq"
+   }
+  },
+  {
+   "file": "d06.jpg",
+   "sha256": "5c6951056872bdca3e35871a5156c1a7256ac93f2ffa32ffc29cb1fc274f4fff",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d06.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Six"
+   }
+  },
+  {
+   "file": "d07.jpg",
+   "sha256": "37b1de62a3d5b4979eca535c2438287c22b94d5b4b6324f4cf34559f63fc7b47",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d07.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Sept"
+   }
+  },
+  {
+   "file": "d08.jpg",
+   "sha256": "a48c91f8ab85328db27bdfb1ee7ec78fdb457af40be9fd317632c418644bd21a",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d08.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Huit"
+   }
+  },
+  {
+   "file": "d09.jpg",
+   "sha256": "b03fd693ab233e4353590ceac4ac44a93457396c0358513238fd40f194335719",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d09.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Neuf"
+   }
+  },
+  {
+   "file": "d10.jpg",
+   "sha256": "6598f853cc97d3438adb9b9b05fc7ec2710ff6490b647a083e5b640fa3b00800",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d10.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Dix"
+   }
+  },
+  {
+   "file": "d11.jpg",
+   "sha256": "64fb3df325cb2d9aaa81f0fa30f9be00da7c9f84320eca4189d1a27bd38f81de",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d11.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Valet"
+   }
+  },
+  {
+   "file": "d12.jpg",
+   "sha256": "dbf5f7ef43f86c330361f43f592e60ae92c1319a57a0ffab8d9342931a207085",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d12.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Cavalier"
+   }
+  },
+  {
+   "file": "d13.jpg",
+   "sha256": "85a10436951592b929b1b7064f0b8a4c4a0fb29df3c540947095f653ab9e539f",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d13.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Reine"
+   }
+  },
+  {
+   "file": "d14.jpg",
+   "sha256": "5a0eee59a1b45c38c2c0357efb155c2395be8314c4212bfb118ed7315c6f84e8",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/d14.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Deniers",
+    "rank": "Roi"
+   }
+  },
+  {
+   "file": "e01.jpg",
+   "sha256": "d38ea324f70eab6e08ddcf9929e252462cc3f86e0ea6a3b3fb0dff70a17b2bd2",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e01.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "As"
+   }
+  },
+  {
+   "file": "e02.jpg",
+   "sha256": "f37d050e42eb7f53b9dcfb99f4bc4ff8a95032cee12d12dbbff8b6326620246a",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e02.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Deux"
+   }
+  },
+  {
+   "file": "e03.jpg",
+   "sha256": "cf1577fc2df4531a137fc8fd73484327fa60e9884cf0fc02868b1e5518fabf01",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e03.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Trois"
+   }
+  },
+  {
+   "file": "e04.jpg",
+   "sha256": "ca261a0bbf53b7d140867ae856a95a394bff49ed0591486e34ddcc67e977883b",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e04.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Quatre"
+   }
+  },
+  {
+   "file": "e05.jpg",
+   "sha256": "10facfca43b535368ce8661f414b0a4224771aac96f8b68fc89c568d292dac70",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e05.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Cinq"
+   }
+  },
+  {
+   "file": "e06.jpg",
+   "sha256": "0ddf133a40bd2a0feca19477e91f50c21e21851f79bf42b411f718b2e138a9a3",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e06.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Six"
+   }
+  },
+  {
+   "file": "e07.jpg",
+   "sha256": "feb66e8502ce16f504fd1aa91096ef03af8193952ed706c45a139512054f957d",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e07.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Sept"
+   }
+  },
+  {
+   "file": "e08.jpg",
+   "sha256": "72dc393bb313638ece37b071c9b59c39be9b399cdff5e1b2283414ca054bfbf5",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e08.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Huit"
+   }
+  },
+  {
+   "file": "e09.jpg",
+   "sha256": "c643d20df6006adb8876ffb0bc6a35bb8a721371b00acf156e87390964ae9f92",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e09.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Neuf"
+   }
+  },
+  {
+   "file": "e10.jpg",
+   "sha256": "aae1fb626d60d024fdc3cd8638b81f557959426cb26ea18fa06381e9780acae8",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e10.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Dix"
+   }
+  },
+  {
+   "file": "e11.jpg",
+   "sha256": "fe36e9845ae1644b4f559cbbd0bb9e9fe1dc68327d2c5b820194ca192acb302b",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e11.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Valet"
+   }
+  },
+  {
+   "file": "e12.jpg",
+   "sha256": "d562f29faff2eecbfab9be081914969a60fd2c27feaeafd5d71ef132c856d92a",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e12.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Cavalier"
+   }
+  },
+  {
+   "file": "e13.jpg",
+   "sha256": "a1cb06a925fba0e70d16608f4145c6b099f9325b8537ff26102a11091cfbc1e1",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e13.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Reine"
+   }
+  },
+  {
+   "file": "e14.jpg",
+   "sha256": "2ad9fdf19c55cf15a475ffb074e950d78cae39c345e835305e28cb67e1f7f9eb",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/e14.jpg",
+   "depicts": {
+    "arcana": "minor",
+    "suit": "Épées",
+    "rank": "Roi"
+   }
+  },
+  {
+   "file": "z01.jpg",
+   "sha256": "dcbaf20c2eeb4bd8f0692994a57f264d1569981106f84f91a5f919e0ce8b34c5",
+   "source": "https://cbdtarot.com/dload/cbdtarot_jpgs_293x567.zip",
+   "zip_member": "JPEGS 20 percent/z01.jpg",
+   "depicts": {
+    "extra": "title card (credit and license notice)"
+   }
+  }
+ ]
+}

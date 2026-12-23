@@ -1,0 +1,2 @@
+• The journal can be exported to a file, and imported from one. Importing only adds readings; it never changes the ones already there.
+• On a tablet, the math stays closed until you open it.

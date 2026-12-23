@@ -1,0 +1,1344 @@
+{
+  "title": "CBD Tarot de Marseille, upscaled",
+  "author": "Dr. Yoav Ben-Dov",
+  "site": "https://www.cbdtarot.com",
+  "credit": "CBD Tarot de Marseille by Dr. Yoav Ben-Dov, www.cbdtarot.com; upscaled 4x for Tarot-Ching",
+  "adaptation": "Each card is Ben-Dov's 293x567 CC scan (original/), upscaled 4x by waifu2x and saved as WebP. Nothing else was changed.",
+  "license": "CC BY-NC-SA 3.0 Unported",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "method": {
+    "tool": "waifu2x-ncnn-vulkan 20250915",
+    "tool_url": "https://github.com/nihui/waifu2x-ncnn-vulkan/releases/download/20250915/waifu2x-ncnn-vulkan-20250915-linux.zip",
+    "tool_sha256": "848e0fba55657d34da90b775b8139e9806dc754798b029f95e106ba8850a731f",
+    "model": "cunet",
+    "scale": 4,
+    "noise": 1,
+    "master": "WebP lossless, art/cbd/masters/ (not in git; in the nightly backup)",
+    "app": "WebP quality 90, sharp YUV, from the master"
+  },
+  "size_px": [
+    1172,
+    2268
+  ],
+  "files": [
+    {
+      "file": "a01.webp",
+      "sha256": "9ae42108de2f51b389a3c30583a5a6b3601a592df568f99d92327883f417201d",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a01.jpg",
+      "source_sha256": "598027cb3eb4cd4f5fefaf9170e663cf70de5e2af1e4ab1cf7f34df9a69720f3",
+      "master": "masters/a01.webp",
+      "master_sha256": "8de0b4d54b728a265fc537cef243d96f71f7cafbdf52efb4fd5469d367b056a0",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "I"
+      }
+    },
+    {
+      "file": "a02.webp",
+      "sha256": "6b2cabbd3a7b0fe5cc0a5f6d68c9b95546e8aa44a7168e62daaee4900d736e36",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a02.jpg",
+      "source_sha256": "2ade3cd50f7afc99406352716316a9c41599f75bd7ff0a2ecf05457e58561e13",
+      "master": "masters/a02.webp",
+      "master_sha256": "cdeb8e8cfd8c38984918e2fd7ac22f0f6c42ae05d92cd544767bcf9d5c4f8a31",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "II"
+      }
+    },
+    {
+      "file": "a03.webp",
+      "sha256": "39300cb0adf473418dff2c86ccfa916412b609920193ad61d0bbf84c973e4391",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a03.jpg",
+      "source_sha256": "a67179b6daf45e8f011453a7741913c0bdef1d9f340581f1501c0f6a52696d5b",
+      "master": "masters/a03.webp",
+      "master_sha256": "41d1fef69458f2e4569a6444bf6201a728cc7139b4f79f3172ef03d5d939eedc",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "III"
+      }
+    },
+    {
+      "file": "a04.webp",
+      "sha256": "0bacd7836ad54fe06b2780aabf5c18b244bb6e1ae3e532dd2ae038bdb312ca95",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a04.jpg",
+      "source_sha256": "d63f3aa514efc51cb4a4dcd23da648d2082a2cbe78a775eb8b6b9ca9cea36312",
+      "master": "masters/a04.webp",
+      "master_sha256": "7682f5fb0d46888782d1e6ef1c748a97589a0aa942961e09bcbdc659b6490b21",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "IIII"
+      }
+    },
+    {
+      "file": "a05.webp",
+      "sha256": "2a4e423c96311a95857fd35af9e0838e8b062cc09b407be37233152578b1101a",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a05.jpg",
+      "source_sha256": "7e6ba3419baf12546dc049fd2057e873a3d880f8a99b390aca93b24cf40cc826",
+      "master": "masters/a05.webp",
+      "master_sha256": "65d9f5c1ed1d1611ad95cc70416bfe5e2d137bfebdc46667176348c9b7da89ea",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "V"
+      }
+    },
+    {
+      "file": "a06.webp",
+      "sha256": "955f4b5c99d541172279c52180588150309eebd7571d01c5876b5618d02e884e",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a06.jpg",
+      "source_sha256": "9479c8a69f00a942b10ffe131d9108a0cb8b8fe0cde2c7fcbbc150aefa0ccad2",
+      "master": "masters/a06.webp",
+      "master_sha256": "1df06cf4d22339400f82d3b1f0add3a962bf26847da3872a7ec7400285e32b62",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "VI"
+      }
+    },
+    {
+      "file": "a07.webp",
+      "sha256": "80c0690f7c1be568662be464eed56686f8e85875998ef60160d23c3172448b66",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a07.jpg",
+      "source_sha256": "343fcff60f44b728699b9c288e1625a25e68a97b59744535a00f6b5c0256c7d0",
+      "master": "masters/a07.webp",
+      "master_sha256": "4389e46c2ed587c5b3827c3ba6202918cbdfa98c1c2498c3bcf9cd337048ba3a",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "VII"
+      }
+    },
+    {
+      "file": "a08.webp",
+      "sha256": "be11d14f3b4c26dbaf06901e55a821adb12bf7243ab96cb8a36d9d8391c37943",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a08.jpg",
+      "source_sha256": "701820cba34618d36baaeee11c9280d8e993c9b9d234b750d65f0612f51d89d2",
+      "master": "masters/a08.webp",
+      "master_sha256": "d5a218815db19acb40a6509a98e353eb846867cc5eecf4ddd5a330080ad11617",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "VIII"
+      }
+    },
+    {
+      "file": "a09.webp",
+      "sha256": "a321b7dc737853a65be4e5e2f9bf9b1c953212c33df479ad2ade340a37d8ee07",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a09.jpg",
+      "source_sha256": "3055efe5561e57bd87ba6849d6b74c17e2fd5348520c866f5d33dccd5ed904dc",
+      "master": "masters/a09.webp",
+      "master_sha256": "5f8576b87ad981983a1365bc54ab5e63e85a99f84536211d99b79db8c09e1ea1",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "VIIII"
+      }
+    },
+    {
+      "file": "a10.webp",
+      "sha256": "f7c1b71742829d3369945171f28c1eec5928bba29f9bc55c336b63eb71ac194a",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a10.jpg",
+      "source_sha256": "242a8f828a4131f46b1dff8e55ee1be27f5d855c64bcd8e8d3f2cbbd34feb91c",
+      "master": "masters/a10.webp",
+      "master_sha256": "5e7df492537d99c37e3e3c13825d279ab20e67ee7b82d88b25f899aa14be777c",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "X"
+      }
+    },
+    {
+      "file": "a11.webp",
+      "sha256": "f07179d8f4b638a87b8a66cbf93dc742dc718cfe86ae1682164537372c51694f",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a11.jpg",
+      "source_sha256": "45a2f8263b299eb36dfd2e5d74dbaf7945f6cf7b8bfe71a40646604d292537c9",
+      "master": "masters/a11.webp",
+      "master_sha256": "cdd334c98151d341535b4a3e7d1318c235bd9eec1bee0a08c67db55bb02104fc",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XI"
+      }
+    },
+    {
+      "file": "a12.webp",
+      "sha256": "761bf11d5d7568c0bd1ff526c697cffc5cfa1a63df6043041f9ff98dcd069c72",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a12.jpg",
+      "source_sha256": "6b7c91fd56163c9cd6f7cbf4b95f238944a367b45334271abb0a41e818a09b4d",
+      "master": "masters/a12.webp",
+      "master_sha256": "156f8bd8d8def101ed2a805de2ed1b6c6c65da7de18220718deeac497e1a6160",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XII"
+      }
+    },
+    {
+      "file": "a13.webp",
+      "sha256": "abd84b52bdff12e5af3b4641a157d2113e43dbec55644c93bf065414e526133b",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a13.jpg",
+      "source_sha256": "9c79622dbcfd10028f21f9b2c8ab5d54f48adf0572f269114d00c4bef870384d",
+      "master": "masters/a13.webp",
+      "master_sha256": "9b9708a96ba5b2adfe0c100e3776dc149783e8bffc153641ce00a12e544551ef",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XIII"
+      }
+    },
+    {
+      "file": "a14.webp",
+      "sha256": "417895e5c02b061412cdbeaa38f8523cbdf8794fc303b20c246f09058f3c0e68",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a14.jpg",
+      "source_sha256": "fc5086a5f4e20d6db18cafc11aba7bae21bd034e620434add641d3b690e3245e",
+      "master": "masters/a14.webp",
+      "master_sha256": "7ad8222a3ef03d18cb9b9cec9321b34212918b99ed75bb69960ba38f4db310ab",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XIIII"
+      }
+    },
+    {
+      "file": "a15.webp",
+      "sha256": "2360262ad4f3823c35937529ad51fe397bd242e16d67872d82420480445129ce",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a15.jpg",
+      "source_sha256": "c04583eb753e8344db8128b6aa0b0cf935eadb5b197897981c3439f8d8c8331c",
+      "master": "masters/a15.webp",
+      "master_sha256": "9e8b0cc3447b98a4db74f521ef1336f987ee4cbdf3b71840ba78fd357fcc4110",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XV"
+      }
+    },
+    {
+      "file": "a16.webp",
+      "sha256": "36bd79eb2d87dbe7588ede0c136f3a29a2fd15f975b57ab011efcef25371606e",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a16.jpg",
+      "source_sha256": "cf4ef7adba411ec028a85d0c9b74e909916d5bd113f6ca678d13bba336056648",
+      "master": "masters/a16.webp",
+      "master_sha256": "edc05867fa7b2c16eb53576efd677b9a9667e620789dd1cca213f395834d6097",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XVI"
+      }
+    },
+    {
+      "file": "a17.webp",
+      "sha256": "32be8f861abaa51491a11f4a7d89ae6886cbf53454fbfc438f0795653d025725",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a17.jpg",
+      "source_sha256": "8854b5d498a0fbbbecefd33d44d7785a92dc70fff7c4380bba7f6eb55d475dae",
+      "master": "masters/a17.webp",
+      "master_sha256": "cee79e83b559bb54a56bbb36ae774f5bff2e3d0db076f269e5120b1706d4f19a",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XVII"
+      }
+    },
+    {
+      "file": "a18.webp",
+      "sha256": "927214e91687b114b7f35a3ce0c87a66e811504df4a0b21b25eaf850b612e48b",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a18.jpg",
+      "source_sha256": "64d1eac2805674770bf9d30be908ed6e1a0d2ddf58f79efe37bfc8d75eb8554f",
+      "master": "masters/a18.webp",
+      "master_sha256": "64464be2dca4bf020c60c3b12a8a7e24c912b545a9ae849cd6b756617bd37ab1",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XVIII"
+      }
+    },
+    {
+      "file": "a19.webp",
+      "sha256": "ab3fa4a2a85925837dea0f015acd20066b13e2acd009ed23f73fc38681ee66c4",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a19.jpg",
+      "source_sha256": "d0fad133b1d40258246011bc9fd74dd593411236bd6137438aeb9c3b23616acb",
+      "master": "masters/a19.webp",
+      "master_sha256": "49184a3e85bd83837cf27520a4098eaa3be657b3f05a6fa46aaa3ac1dcd98ef9",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XVIIII"
+      }
+    },
+    {
+      "file": "a20.webp",
+      "sha256": "ace03c323fabfd8894485ff7f1a10a9af346b2567aaa42cf3ba232f9a2c3a037",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a20.jpg",
+      "source_sha256": "d02cf36c9dc14301e9df1cf880a2f237edb35ee9e913940c1d95c0ef7210592e",
+      "master": "masters/a20.webp",
+      "master_sha256": "7c1bb600dcc9fa5be1bac7bbde91e89cab78dfeebaf654e81cf2fa63aa4b4771",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XX"
+      }
+    },
+    {
+      "file": "a21.webp",
+      "sha256": "a258ce13b17624a39235de4ffba281b574a0a232255abed773b450920c70cc95",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a21.jpg",
+      "source_sha256": "a5d40e54f5758c9110b2c0dfb31d6b607906bd57db806194a15cea35ef082901",
+      "master": "masters/a21.webp",
+      "master_sha256": "efee185c4a3d2f62f1baede4e2084a79439745684cf6b2420526b885159d6ce6",
+      "depicts": {
+        "arcana": "major",
+        "numeral": "XXI"
+      }
+    },
+    {
+      "file": "a22.webp",
+      "sha256": "096b6503f9b7a9b9a39475a7c443f3ee2320bc161a37dd083783887711b6e0b0",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "a22.jpg",
+      "source_sha256": "b23523f5bc97b1d293447d116d78e394601297ae03a97d8fd74ab9ef371be640",
+      "master": "masters/a22.webp",
+      "master_sha256": "f93c8a46b0367b058b4ddf1f5bfa52a2e1523e31503dce0fa384a4b25d75a626",
+      "depicts": {
+        "arcana": "major",
+        "numeral": null
+      }
+    },
+    {
+      "file": "b01.webp",
+      "sha256": "cacaac501dfbf6aa0ece1f44e9949aea029799e480f8e02ff64e97903d71d1cf",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b01.jpg",
+      "source_sha256": "b4bf5f036c9c134364fcaa0c0abf3095233ddeb2c4db6360ba6eded7d94c9238",
+      "master": "masters/b01.webp",
+      "master_sha256": "1605a628866b4298d6794d3b5a3ce769d2be7d413e8c20889cc8c801dd95323e",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "As"
+      }
+    },
+    {
+      "file": "b02.webp",
+      "sha256": "1d779ce731a742ca777d95e708a80dfaa40044cff1efd6166c02063b067a2949",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b02.jpg",
+      "source_sha256": "8574f2ebeccd49c451f0302d44df9910e6e25cc57de522960a3283ae54ddec56",
+      "master": "masters/b02.webp",
+      "master_sha256": "ddb8c1cfb7bc7f8ede54d8614a43f8ecdb9d3351d09659750a4ca4845a7636e4",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Deux"
+      }
+    },
+    {
+      "file": "b03.webp",
+      "sha256": "ddfa0a5c5d3ebb45afe629051d650241ae9246aa1eb7b63a8653712cd5117a66",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b03.jpg",
+      "source_sha256": "ea0e09a2d6866c93f25aa57a2bd42ef682c771804ed0bd86da1e51a5519e73ac",
+      "master": "masters/b03.webp",
+      "master_sha256": "34b3504be3de6cd52a0a1ed99fb4b1dd129e0f9c275d6e96b6516931bc0e6278",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Trois"
+      }
+    },
+    {
+      "file": "b04.webp",
+      "sha256": "1e3252d944a995ce4bb8f7d2a1e8443710129767349fe9db2489b4d2e97aa3f9",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b04.jpg",
+      "source_sha256": "fc3a73afdafd5c1736a2e02b995475c813845e0da96f431424c62fdb6e0dce11",
+      "master": "masters/b04.webp",
+      "master_sha256": "779588272b2ec99a096c4acc2465d8c039a0f9296c8e7665a9143f3cdf9811ca",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Quatre"
+      }
+    },
+    {
+      "file": "b05.webp",
+      "sha256": "db547abed3e4b17ef1cd873e440fa1cf28814e4cda8a031a2a8efb6181db6101",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b05.jpg",
+      "source_sha256": "963531b69bc5fe58f5ce1eb2736b5118cbb41ef2fd805bbf7bcb6139de764a63",
+      "master": "masters/b05.webp",
+      "master_sha256": "14653f720de93532a407af5477e2fc5d21c1c01ce53116b6880041a5ec0fea20",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Cinq"
+      }
+    },
+    {
+      "file": "b06.webp",
+      "sha256": "158c85db4291ff86ed99ddc4c1939dda34a1be4f2196b831bada6abf65e31dd7",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b06.jpg",
+      "source_sha256": "a0313724790deb75e95e957fe2694f320a841ee2572ea0cb1a46d4810c85e3ae",
+      "master": "masters/b06.webp",
+      "master_sha256": "9d6c008a50f807f434370ab3429e226868bfa1e951bf0e5e6a8a6e4eeda84a8b",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Six"
+      }
+    },
+    {
+      "file": "b07.webp",
+      "sha256": "e311c7c679446990df6859b239fd138ab044bfa724641bec0d9c1835e02aa2c8",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b07.jpg",
+      "source_sha256": "b44b92b2e712a177ae47dca30b11476277fa3608c6202167e51ab442d7487dc5",
+      "master": "masters/b07.webp",
+      "master_sha256": "b8d1c877ab74d102ecf4ecbd9c1fdf72ea8b96de71e3ef64f8c7fbc580ffdf10",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Sept"
+      }
+    },
+    {
+      "file": "b08.webp",
+      "sha256": "1273f3175f28041d50ef5f93b61e0ed003d52a986fac8fa26029c14ff05293b1",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b08.jpg",
+      "source_sha256": "a98806124b4f760c4083319c29c120aea9137bcb44fabd01c0012c888b8d6970",
+      "master": "masters/b08.webp",
+      "master_sha256": "0d12a514152a59567f79993185c436b5ed86d383343c553f032fb1fafc18aa54",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Huit"
+      }
+    },
+    {
+      "file": "b09.webp",
+      "sha256": "f8c83435ab694098f8215bded60a40349d7fb13a187f0c85cdbe1724f456a525",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b09.jpg",
+      "source_sha256": "3c4125e5ed2c7b7a24afe6fdddbcbf36fed93ef15ebb77a26057061a6ecc122b",
+      "master": "masters/b09.webp",
+      "master_sha256": "c5e422d303b89a393193dcdc6b08659c3aa738f668363265b6e9e03e556fb310",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Neuf"
+      }
+    },
+    {
+      "file": "b10.webp",
+      "sha256": "e6fc3d832aecc819ab42797c80cdc89d144e5bf0a98043db2841f0739d1bacfd",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b10.jpg",
+      "source_sha256": "3fdb208fa2a61460d3699d640c39614707ad6049a7529627b5476d4115662bcc",
+      "master": "masters/b10.webp",
+      "master_sha256": "6284df1a95caeaf63c0700bfd8bdb07cc64ed13d57c1003ab35d894372c07e18",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Dix"
+      }
+    },
+    {
+      "file": "b11.webp",
+      "sha256": "59e18c2a7de3b385f1b28d66a4f26eb86565cd582a63e98bea9794b8ec9fda19",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b11.jpg",
+      "source_sha256": "160aa95dee61490615254fffd1b29399bc1b8c268b13017b84d73febb4b2c691",
+      "master": "masters/b11.webp",
+      "master_sha256": "8e4c1fdfefeeb1146f94aadbf05f9a8fc5a72b6b1451acb11790cf36f4f94420",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Valet"
+      }
+    },
+    {
+      "file": "b12.webp",
+      "sha256": "a040a1c44901d71ec188245e41f8c42ffa460d9885158d94a96587a53728e7af",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b12.jpg",
+      "source_sha256": "3690d1d5c63c661e22c57fbf62f71039e1123c77dacde0c222256896bdf69af0",
+      "master": "masters/b12.webp",
+      "master_sha256": "33d4cf22f073e3a4b62da53d6b0de824e2ef72a7ef86d6484067c6f6dd30a1b2",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Cavalier"
+      }
+    },
+    {
+      "file": "b13.webp",
+      "sha256": "7670245edd54e7b97389e96803aee4be45962c2916d2e1d65eeb30a16c68d496",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b13.jpg",
+      "source_sha256": "fb4651a2e23d4d5750b0e4559c4245ec1df7be76c6b3d697dee9d8ead9f3b883",
+      "master": "masters/b13.webp",
+      "master_sha256": "70a7522df7c72b359775d8a7c67335ee73c9df3aff1e5a0a49e487987ce34525",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Reine"
+      }
+    },
+    {
+      "file": "b14.webp",
+      "sha256": "9bfd1143637151e3ef5f8e31f4918184d36005df9f0f91ae789abff78a49bcc2",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "b14.jpg",
+      "source_sha256": "4a09e7da80df44cd44058e5accf5fbd664233ce23921b99faa625ad45d3f2a39",
+      "master": "masters/b14.webp",
+      "master_sha256": "e4a9b4cdd49af18f46acf71bdca14fd1c588de90fb022c40827cc08bf3b98bf0",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Bâtons",
+        "rank": "Roi"
+      }
+    },
+    {
+      "file": "c01.webp",
+      "sha256": "50519eb1171fc5357ada1d6a5732fbe88157cc41d1235255d76b754dc63997f8",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c01.jpg",
+      "source_sha256": "91b76736f064ecdc477adfc699e1443ac4779acc1fadb32bf7595a2ce8a0e54d",
+      "master": "masters/c01.webp",
+      "master_sha256": "07233881e020b24b5fdc9f7a401cbefe9ae33da07c7e7240f77b49402a3be55f",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "As"
+      }
+    },
+    {
+      "file": "c02.webp",
+      "sha256": "5e4c3cb44205db4cdf06fdffa4c95581853e5247349ec48ab8b146ecee746f1b",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c02.jpg",
+      "source_sha256": "07f93d19395e7f6abf694a9f1432479ed0f3bb8f9b2e5f42f93049afd386ba4a",
+      "master": "masters/c02.webp",
+      "master_sha256": "2da783572e01062e4d3546b84e46d74ff206f8241351bcacc77b82b0d702a11a",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Deux"
+      }
+    },
+    {
+      "file": "c03.webp",
+      "sha256": "589cfce55343cc4f68ffc3cd91151528becb4b51c25bc4d91797d774851e5375",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c03.jpg",
+      "source_sha256": "daf423ab9063f592e6626f3a7e677f0efb569b1534b600aa147b3cc561f8145d",
+      "master": "masters/c03.webp",
+      "master_sha256": "ab11ef325097c699b8bd2adad78c94e1efef78dc7beab86c5d7c575c622e4ea9",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Trois"
+      }
+    },
+    {
+      "file": "c04.webp",
+      "sha256": "c3b84fc1c28f183eb0b5467e8090ea299a72e96637f3a9418c85e90c0787c2d9",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c04.jpg",
+      "source_sha256": "5a575a17aa9292dd79725d7125c0efddce14ddc9e4503cde666419d77ba540f3",
+      "master": "masters/c04.webp",
+      "master_sha256": "e8ead4daf7b7d3e22bdedd213b5fe6765069cded8ba39cfccd516c784459075b",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Quatre"
+      }
+    },
+    {
+      "file": "c05.webp",
+      "sha256": "6cb8d69b04f0e3044c863584641aa5e33047aa29df0341b2ae59a1d9d3b64f47",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c05.jpg",
+      "source_sha256": "458080199f13261fb329f86fcc96010fdb2ee4fb81af154928b33764df4e5dae",
+      "master": "masters/c05.webp",
+      "master_sha256": "efdae02c57360ea2336844b285873e2bf410d0242f531760422d5a33d3e009b4",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Cinq"
+      }
+    },
+    {
+      "file": "c06.webp",
+      "sha256": "a91b325a8a6b7710887fa25f0b0fdd25eef9a5ebf4821848d6d287afc602e963",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c06.jpg",
+      "source_sha256": "324e59c76b0785bf40ab4ff12b06e144e4a65d5aaa0deab88d042acb4635f825",
+      "master": "masters/c06.webp",
+      "master_sha256": "ec7a80f05d02edd9abb17c7e5b702e300a92181a69eb7fe2a92bc28d8c8c62a6",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Six"
+      }
+    },
+    {
+      "file": "c07.webp",
+      "sha256": "2096af368a5cb00372f0eb54f95694ce66e9e9726f1150222ffb54b7c56cb9ca",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c07.jpg",
+      "source_sha256": "20b744a760bb073305188d74488c4ffa732df7a12b3b2ce2797746f0832f9f8b",
+      "master": "masters/c07.webp",
+      "master_sha256": "d44cac53242da711d7aecbad36ff4216c5215312e74a851a74a435e8e1e37ee2",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Sept"
+      }
+    },
+    {
+      "file": "c08.webp",
+      "sha256": "214124831b048951a12ef914022bfdbe5dfcef97801f558a4f60fb9cad8ad6f9",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c08.jpg",
+      "source_sha256": "3891476c6dd812f7e9e925cef32a7f4e94958dcefd2934e7a1e526a69a5a1d76",
+      "master": "masters/c08.webp",
+      "master_sha256": "2bf47b57ff99673e90621636373bdf271472620cbc4ef2b64eac4702c20746b8",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Huit"
+      }
+    },
+    {
+      "file": "c09.webp",
+      "sha256": "26b6c1b3ad3b96b17e18d0bade80b5765e81390f459a085752e4ea9acc839d6d",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c09.jpg",
+      "source_sha256": "d68e859c2e4c03667969af91c243a14cd128f35fed35e36a314c0202229a14bc",
+      "master": "masters/c09.webp",
+      "master_sha256": "8a4e34a43db5af3af95dd50e91d0c422ae588ebe1d5690dd10855f87c05f2ebe",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Neuf"
+      }
+    },
+    {
+      "file": "c10.webp",
+      "sha256": "5f9c090051fcc7d7469a963f5d4f5cdfb5965bca30d99dbe21dfb40f9ef9c061",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c10.jpg",
+      "source_sha256": "37f04c05957b7227974e66086b77ccc6867ee2e530d30d6614efc2865128ebe8",
+      "master": "masters/c10.webp",
+      "master_sha256": "aaa9fe6ac3a1e3264ff8ac89e4978c939d29c5a0fca9c82afe8a148e1c7ede9f",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Dix"
+      }
+    },
+    {
+      "file": "c11.webp",
+      "sha256": "602911258de0f8056fc714186e748be2daf7aa0c1e4447aed735d31c4ac9b7c5",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c11.jpg",
+      "source_sha256": "4fb919fa35b39a4f108e1c1c6dabca9a86e36f6567b01991379c68dd6122f63d",
+      "master": "masters/c11.webp",
+      "master_sha256": "306f538d7daee1b25da0d85df80f5f7763669c2edcd54c9da10cd4ebca672e5a",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Valet"
+      }
+    },
+    {
+      "file": "c12.webp",
+      "sha256": "02cebdf0f9bef0116026592cb3179f202aa5cec21f7e6482cce0e2902ac788b8",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c12.jpg",
+      "source_sha256": "ba418957200da0fc8a66280fe5cb9d0db0fa30fc436ea08d76911ae6dc1df3cf",
+      "master": "masters/c12.webp",
+      "master_sha256": "6c50fb72298c80995b24cd20bb5895e1d5a7174a1a7d73cce2d94942543a3969",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Cavalier"
+      }
+    },
+    {
+      "file": "c13.webp",
+      "sha256": "5d8ff8ea6d803dcfd2da8b4f2f37d7aa6bc4ec9bb54b916c0ac763ee9a31f0d4",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c13.jpg",
+      "source_sha256": "4d761dc554474b473a38e07cce94235b9f55ddaf699133f541e123b0d2385070",
+      "master": "masters/c13.webp",
+      "master_sha256": "54d90ad015a5c36853a9cbcf82f465f128bd2f2b7f2f72f2e2daeb6104ca5d2e",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Reine"
+      }
+    },
+    {
+      "file": "c14.webp",
+      "sha256": "b61ffaf1522b6d365695e27d56458baaa7a291295e9f247ce6308b4fce109a1f",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "c14.jpg",
+      "source_sha256": "010cfe4990e1caaa85c449db4b0b407d0924b58013fcf89c41efff5a3e5e2998",
+      "master": "masters/c14.webp",
+      "master_sha256": "ec22a253b9ef9fec970fee1016cb6f58c3c7d48d0ec2e496784a7b9f46d9a9b9",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Coupes",
+        "rank": "Roi"
+      }
+    },
+    {
+      "file": "cardback.webp",
+      "sha256": "5ac7a75d2fc451085ddf98297330d8a5a1281b1ee880aa06ce132cb86a69e9b3",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "cardback.jpg",
+      "source_sha256": "f5421d829e424813f8fc6bf85d5e6db2ac99d6583ea137417fd905270251680b",
+      "master": "masters/cardback.webp",
+      "master_sha256": "c039307d2f8622dbe24b246d8c149feb4816a44afa5935b19ce5ea22f28913ab",
+      "depicts": {
+        "extra": "card back"
+      }
+    },
+    {
+      "file": "d01.webp",
+      "sha256": "43d8e1214fcc5f7d2886336bebcb0abd2766a8fd40ee492de530a2656b7788c1",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d01.jpg",
+      "source_sha256": "61900d33524bf35ad5f2f97517a2fcd74e69c040f2d58a336f58654ec8196b5b",
+      "master": "masters/d01.webp",
+      "master_sha256": "720c7f5618a251d49827f3f69df799ce943f74228b7e9bd1038debb58b3edf48",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "As"
+      }
+    },
+    {
+      "file": "d02.webp",
+      "sha256": "f9dac3b4c52008f8074ba9a631fd61fe213663f8cd0980b298df30b9530cdb59",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d02.jpg",
+      "source_sha256": "b9bad09070fbd3b631d18698f209fdcb8c4c5936e11400e028aa26040201ad6a",
+      "master": "masters/d02.webp",
+      "master_sha256": "2a2c886adc64b1551fbd3fb8af3c3ae130c155f468c56a283ef07ae2d60a91d3",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Deux"
+      }
+    },
+    {
+      "file": "d03.webp",
+      "sha256": "062a955bb7a3d9b86ab971615ae29f1caafe97c99dd0f6e7b1929447bb57e910",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d03.jpg",
+      "source_sha256": "8d980995e228b59d247a8d53fdb774bf0974004e72693d661f946f0f478b1d80",
+      "master": "masters/d03.webp",
+      "master_sha256": "6823bdac710dbd3ea07668342a5285dcc0d616458ea393238101049db0995a4d",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Trois"
+      }
+    },
+    {
+      "file": "d04.webp",
+      "sha256": "3ab28edf8eb4478c5f175c8d616985fd703a103b85b35d04575ebe76b3234555",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d04.jpg",
+      "source_sha256": "55fe2fd72cedbfed91e22b1025130d7d192b491739873c13de95abe7c1f5fe7a",
+      "master": "masters/d04.webp",
+      "master_sha256": "81b247610575782e9598878530cf4c5351ac3da8ec4bd49ceca73a91bac31228",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Quatre"
+      }
+    },
+    {
+      "file": "d05.webp",
+      "sha256": "ab4f1d382920bf76b54f26829ebc6032c363234cdf71ad439686df1a8072cc50",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d05.jpg",
+      "source_sha256": "a8e62779ad39455253725d4d60bffb5cc8b4b755e190f88ee1f0939ab895bfff",
+      "master": "masters/d05.webp",
+      "master_sha256": "73093c6506be0c02d942c3ee57177e1f7e19bdd14500145e6e70d094d3649742",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Cinq"
+      }
+    },
+    {
+      "file": "d06.webp",
+      "sha256": "2529fbb8026ae7a75c034c3ea6e48b99616db95db6dfbaa244922a137082a2b8",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d06.jpg",
+      "source_sha256": "5c6951056872bdca3e35871a5156c1a7256ac93f2ffa32ffc29cb1fc274f4fff",
+      "master": "masters/d06.webp",
+      "master_sha256": "b9eef7503f04e94368e4b7dfc0023b23e990e0f0eca988c68b9860f6765391d8",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Six"
+      }
+    },
+    {
+      "file": "d07.webp",
+      "sha256": "7d2b6c8d79669c3eebc5a46072f29c05bf8f18f72c98c876c9fe96e144eb3f89",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d07.jpg",
+      "source_sha256": "37b1de62a3d5b4979eca535c2438287c22b94d5b4b6324f4cf34559f63fc7b47",
+      "master": "masters/d07.webp",
+      "master_sha256": "8d73f7e6b44dab676aed7c0f55ac59d38b910a95cf8c8f2f7a2d56cc5f4e1b53",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Sept"
+      }
+    },
+    {
+      "file": "d08.webp",
+      "sha256": "50884e482c2bf49d146ffe720696974b8edb0b66d301969c18bfd6e737991af2",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d08.jpg",
+      "source_sha256": "a48c91f8ab85328db27bdfb1ee7ec78fdb457af40be9fd317632c418644bd21a",
+      "master": "masters/d08.webp",
+      "master_sha256": "97807e7c5e23a79ccd7616373d21a7580fd13513b9fa8347b1f906338b27cbfc",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Huit"
+      }
+    },
+    {
+      "file": "d09.webp",
+      "sha256": "c519ce1c54fd8b7cc2ae165b0072796e2471fd96a60a27b34f108de7e9e92913",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d09.jpg",
+      "source_sha256": "b03fd693ab233e4353590ceac4ac44a93457396c0358513238fd40f194335719",
+      "master": "masters/d09.webp",
+      "master_sha256": "0a28a7d666a802588092cf5dc80a77050b2e8a322a32cdc5959df47bf79547f0",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Neuf"
+      }
+    },
+    {
+      "file": "d10.webp",
+      "sha256": "7ae64085c282229e3581b147f7a906481463a5fd0bbdd4f6a69c7122f8fc6a44",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d10.jpg",
+      "source_sha256": "6598f853cc97d3438adb9b9b05fc7ec2710ff6490b647a083e5b640fa3b00800",
+      "master": "masters/d10.webp",
+      "master_sha256": "a83ca7f82c233e3ab56e6568a6507600a204dd6f325fbc1a86fcfedfbb2dbc39",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Dix"
+      }
+    },
+    {
+      "file": "d11.webp",
+      "sha256": "a9d99674b3d5abb743adbe16cf93df8f17c9bcd11bb33a1e31f39479d456af5c",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d11.jpg",
+      "source_sha256": "64fb3df325cb2d9aaa81f0fa30f9be00da7c9f84320eca4189d1a27bd38f81de",
+      "master": "masters/d11.webp",
+      "master_sha256": "7a407eee33c6813a8183e5e7ee3f485f9ebfd408fd2393eef345e56777faa451",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Valet"
+      }
+    },
+    {
+      "file": "d12.webp",
+      "sha256": "7c0890971dee8c854ddfe41038efb05815c178987932afff2a415adc77b4f277",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d12.jpg",
+      "source_sha256": "dbf5f7ef43f86c330361f43f592e60ae92c1319a57a0ffab8d9342931a207085",
+      "master": "masters/d12.webp",
+      "master_sha256": "b2541597d39be6d8e066e595fc88e6b9acf96571d09e160c661931917c5ee991",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Cavalier"
+      }
+    },
+    {
+      "file": "d13.webp",
+      "sha256": "27a1a468efe3269973304ed1f5d8b80c13141ce33b07c983811fe7e3e6d25102",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d13.jpg",
+      "source_sha256": "85a10436951592b929b1b7064f0b8a4c4a0fb29df3c540947095f653ab9e539f",
+      "master": "masters/d13.webp",
+      "master_sha256": "76d1689349c73545a380b0e406fe32337058cca971c2967455d5b3f640e63ff8",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Reine"
+      }
+    },
+    {
+      "file": "d14.webp",
+      "sha256": "0d1b12c936b2b5ac72da6014c3396ddb531a64af5dd86ab6ebd33088d22c1e7c",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "d14.jpg",
+      "source_sha256": "5a0eee59a1b45c38c2c0357efb155c2395be8314c4212bfb118ed7315c6f84e8",
+      "master": "masters/d14.webp",
+      "master_sha256": "ad82a4aad14003b90e3675415192eba7ba80ff51dc482ddfbb98796e8522cbe8",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Deniers",
+        "rank": "Roi"
+      }
+    },
+    {
+      "file": "e01.webp",
+      "sha256": "3e0e84706f991b1cebe6e7c8a0d01a4809d5e021450f547a9bf540a8ad9f5c94",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e01.jpg",
+      "source_sha256": "d38ea324f70eab6e08ddcf9929e252462cc3f86e0ea6a3b3fb0dff70a17b2bd2",
+      "master": "masters/e01.webp",
+      "master_sha256": "77e6c406c8a047e91c4e9da688ca70ca91ecb32274b12fd0b29bab6dec2e15eb",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "As"
+      }
+    },
+    {
+      "file": "e02.webp",
+      "sha256": "814dab0575fde39f794942a4926cfdfd6d0bfe3568600a6203379acbd3471bc9",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e02.jpg",
+      "source_sha256": "f37d050e42eb7f53b9dcfb99f4bc4ff8a95032cee12d12dbbff8b6326620246a",
+      "master": "masters/e02.webp",
+      "master_sha256": "b31d13a32f16e7e4f9442d907b04381e9e2bdf968020b2e778a4d86451bed57d",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Deux"
+      }
+    },
+    {
+      "file": "e03.webp",
+      "sha256": "1a23c005799c0650c49204ef03e1f684af32f7327066e087a3a2c5650c651486",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e03.jpg",
+      "source_sha256": "cf1577fc2df4531a137fc8fd73484327fa60e9884cf0fc02868b1e5518fabf01",
+      "master": "masters/e03.webp",
+      "master_sha256": "bd88634e6a354063cb1c9fda1c978c7435b1064cd283c2c671ceffa76aaf430b",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Trois"
+      }
+    },
+    {
+      "file": "e04.webp",
+      "sha256": "f726f98208303a957ecb90b82c2103e0a3363e2499dc9ef8c77dd03d6ef72c4f",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e04.jpg",
+      "source_sha256": "ca261a0bbf53b7d140867ae856a95a394bff49ed0591486e34ddcc67e977883b",
+      "master": "masters/e04.webp",
+      "master_sha256": "5172e67fa754531997725041ca70c2776083cbf66e7ddf5b83a848441cf154e5",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Quatre"
+      }
+    },
+    {
+      "file": "e05.webp",
+      "sha256": "bd3e0e605ba59b80008963988b2521a3df5d0a0776298d848230247ec424c768",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e05.jpg",
+      "source_sha256": "10facfca43b535368ce8661f414b0a4224771aac96f8b68fc89c568d292dac70",
+      "master": "masters/e05.webp",
+      "master_sha256": "c230cc85e2474d4dc817ffdc8ce66a8a634985998f751a8c845b55e2e62a6f1f",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Cinq"
+      }
+    },
+    {
+      "file": "e06.webp",
+      "sha256": "c891ac5817f886d466abeea8c4fb3d650c42807ec4889b86dbf981c172e28730",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e06.jpg",
+      "source_sha256": "0ddf133a40bd2a0feca19477e91f50c21e21851f79bf42b411f718b2e138a9a3",
+      "master": "masters/e06.webp",
+      "master_sha256": "36ab2ecabf9a9d7492f88a19f9ddd602ab1a5b0b2167adbed53c00d9c56f7531",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Six"
+      }
+    },
+    {
+      "file": "e07.webp",
+      "sha256": "9577637ad8894cdeddd46b2219ecfc60ea0d7706f2a2457b5f14d037839ef7c7",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e07.jpg",
+      "source_sha256": "feb66e8502ce16f504fd1aa91096ef03af8193952ed706c45a139512054f957d",
+      "master": "masters/e07.webp",
+      "master_sha256": "702e509eebd3d3becb3a3992b7b69d310c884353c154278c1fb3744c2f10c979",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Sept"
+      }
+    },
+    {
+      "file": "e08.webp",
+      "sha256": "a4182f95a671bb766a8e8e38289f6bac66c7b1d7d31937e6b50177758d644ae5",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e08.jpg",
+      "source_sha256": "72dc393bb313638ece37b071c9b59c39be9b399cdff5e1b2283414ca054bfbf5",
+      "master": "masters/e08.webp",
+      "master_sha256": "1b95f38d2c32ac627e289a75907b9d2d33397ead9e1d7cebf0c006a0393f8047",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Huit"
+      }
+    },
+    {
+      "file": "e09.webp",
+      "sha256": "e477b4758e098c358698576040c71c65abc6927d8a84d8a7425a4e712fa4835d",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e09.jpg",
+      "source_sha256": "c643d20df6006adb8876ffb0bc6a35bb8a721371b00acf156e87390964ae9f92",
+      "master": "masters/e09.webp",
+      "master_sha256": "d098a3c47f6cef8b61cbf8ee572c077d1abf60d73e8cfd9042d296e15fa6ef4a",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Neuf"
+      }
+    },
+    {
+      "file": "e10.webp",
+      "sha256": "bb2bb85c464361dc640a79e5efb72375eb6ed0800c4b72139e90c8ed3e3f9953",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e10.jpg",
+      "source_sha256": "aae1fb626d60d024fdc3cd8638b81f557959426cb26ea18fa06381e9780acae8",
+      "master": "masters/e10.webp",
+      "master_sha256": "8192376455ee1591c7827405097335dfe70e32c5e56c6dc1914e7204fd9317a8",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Dix"
+      }
+    },
+    {
+      "file": "e11.webp",
+      "sha256": "eff0ba1213c1997bbe03d08707d179899129d4775fed70423e452739f4434992",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e11.jpg",
+      "source_sha256": "fe36e9845ae1644b4f559cbbd0bb9e9fe1dc68327d2c5b820194ca192acb302b",
+      "master": "masters/e11.webp",
+      "master_sha256": "8a36136fe0948faf45aeae37d2356d5547dfc757cc66abc898ec8f6f4c8dbdf6",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Valet"
+      }
+    },
+    {
+      "file": "e12.webp",
+      "sha256": "d39ac7cfbf35686ba5e86ef412ea99c61307102716dd6b2beaeb98486be15f27",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e12.jpg",
+      "source_sha256": "d562f29faff2eecbfab9be081914969a60fd2c27feaeafd5d71ef132c856d92a",
+      "master": "masters/e12.webp",
+      "master_sha256": "b148f8d29936d09f69205e26bd94085f91228e93b7b3075359516992c80c4801",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Cavalier"
+      }
+    },
+    {
+      "file": "e13.webp",
+      "sha256": "2ce2d488ee23297bf651c2d97617b99b6db6350ace397a291c86b76226ea2c24",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e13.jpg",
+      "source_sha256": "a1cb06a925fba0e70d16608f4145c6b099f9325b8537ff26102a11091cfbc1e1",
+      "master": "masters/e13.webp",
+      "master_sha256": "4984139e30538c281a161cd172e3c96d8dff691fe88d4057aafc320ce97bf1f8",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Reine"
+      }
+    },
+    {
+      "file": "e14.webp",
+      "sha256": "4617c6be5645c79b065528fa6ee1a536253297a27b407582adc501b0d48c2cb2",
+      "size_px": [
+        1172,
+        2268
+      ],
+      "source": "e14.jpg",
+      "source_sha256": "2ad9fdf19c55cf15a475ffb074e950d78cae39c345e835305e28cb67e1f7f9eb",
+      "master": "masters/e14.webp",
+      "master_sha256": "111451f9183b5a14c794e35c8b39d2ae5c072cf3d82d5e914a6022b3966cd773",
+      "depicts": {
+        "arcana": "minor",
+        "suit": "Épées",
+        "rank": "Roi"
+      }
+    }
+  ]
+}

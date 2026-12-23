@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Android build output
+.gradle/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Lossless upscaled masters (art/upscale.py) and contact sheets (art/check_cards.py)
+art/cbd/masters/
+art/trial/

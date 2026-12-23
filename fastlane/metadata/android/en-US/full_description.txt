@@ -1,0 +1,23 @@
+Tarot-Ching is a meditation system that uses an I Ching coin cast to derive a three-card Tarot de
+Marseille spread, based on the positional associations described by Alejandro Jodorowsky. The left
+card comes from the cast, the middle card is drawn, and the right card is derived from both, each
+with an exactly equal draw probability. It is a free tool for reflection. It gives no meanings for
+the cards or the hexagrams; the reading is yours to make.
+
+It works best when done by hand: Toss your own three coins for each line, and draw the middle card
+from your own deck. The app can simulate either or both, and the reading works the same way.
+
+• The hexagram, by King Wen number, character and pinyin, and the hexagram it changes to
+• Moving lines mark the card of their set: 動 for one, 雙動 for both
+• Each card full size, from Ben-Dov's CBD Tarot de Marseille
+• Show the math: every step of a reading, with its numbers
+• A journal of your readings, with your question and notes, which you can export and import
+• Light and dark, phones and tablets, in landscape
+
+Every claim of evenness is proved and checked by tests that count every case; the proof is at
+hepteract.com/tarot-ching/proof/.
+
+Offline: no internet access, no accounts, no analytics, no ads. Nothing leaves your phone.
+
+The card images are the CBD Tarot de Marseille by Dr. Yoav Ben-Dov, www.cbdtarot.com, licensed
+CC BY-NC-SA, upscaled for this app and shared under the same license. The code is GPL-3.0-or-later.

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by art/icon.py: 20 觀 Guān to 61 中孚 Zhōng Fú, its moving lines in gold. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1A1917" android:pathData="M33.480,55.296H49.896V59.616H33.480ZM58.104,55.296H74.520V59.616H58.104ZM33.480,48.384H49.896V52.704H33.480ZM58.104,48.384H74.520V52.704H58.104ZM33.480,36.612H74.520V40.932H33.480ZM33.480,29.700H74.520V34.020H33.480Z" />
+    <path android:fillColor="#A67C12" android:pathData="M33.480,73.980H49.896V78.300H33.480ZM58.104,73.980H74.520V78.300H58.104ZM33.480,67.068H49.896V71.388H33.480ZM58.104,67.068H74.520V71.388H58.104Z" />
+</vector>
