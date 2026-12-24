@@ -1,5 +1,5 @@
-// "Doing it by hand" before the first reading only, and About: the credits, the licenses, privacy
-// and a version that matches pubspec.yaml.
+// "Doing it by hand" before the first reading only, and About: the credits, the source, the
+// licenses, privacy and a version that matches pubspec.yaml.
 import 'dart:io';
 import 'dart:math';
 
@@ -52,7 +52,7 @@ void main() {
     expect(Navigator.of(tester.element(find.text(text.newReading))).canPop(), isFalse);
   });
 
-  testWidgets('About: the credits, privacy, the licenses and the version', (tester) async {
+  testWidgets('About: the credits, the source, privacy, the licenses and the version', (tester) async {
     await tester.pumpWidget(MaterialApp(home: const AboutScreen()));
     final s = find.byType(Scrollable).first;
     for (final t in [
@@ -60,6 +60,7 @@ void main() {
       text.steering,
       text.cardCredit,
       text.jodorowskyCredit,
+      text.source,
       text.privacy,
       text.version(text.appVersion),
     ]) {

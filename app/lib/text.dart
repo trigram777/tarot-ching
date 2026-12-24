@@ -7,7 +7,7 @@ library;
 const String appName = 'Tarot-Ching';
 
 /// The app's version, as `pubspec.yaml` gives it (a test keeps the two in step).
-const String appVersion = '1.1.0';
+const String appVersion = '1.1.1';
 
 // Home.
 const String newReading = 'New reading';
@@ -140,6 +140,10 @@ const String jodorowskyCredit =
     'Approaching the Tarot itself as a ritualized metalanguage follows from Alejandro Jodorowsky.';
 const String fontCredit =
     'The Chinese characters are set in Noto Serif TC, under the SIL Open Font License.';
+const String sourceTitle = 'The source';
+const String source =
+    'The code is free software under the GNU General Public License, version 3 or later: '
+    'github.com/trigram777/tarot-ching';
 const String howItWorksTitle = 'How it works';
 const List<String> howItWorks = [
   'The 18 coins of the cast give the hexagram and, read as one binary number, the left card: '

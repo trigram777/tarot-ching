@@ -1,0 +1,1 @@
+The About page names the source code and its license, the GPL. Nothing else has changed.

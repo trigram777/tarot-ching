@@ -1,5 +1,5 @@
 /// "Doing it by hand", shown before the first reading, and About, which keeps it after that
-/// from there: the credits, how it works, the licenses, privacy and the
+/// from there: the credits, how it works, the source, the licenses, privacy and the
 /// version.
 library;
 
@@ -152,6 +152,9 @@ class AboutScreen extends StatelessWidget {
         _paragraphs(context, [text.steering]),
         _heading(context, text.credits),
         _paragraphs(context, [text.cardCredit, text.jodorowskyCredit, text.fontCredit]),
+        _heading(context, text.sourceTitle),
+        SelectableText(text.source, style: bodyStyle(look, isWide(MediaQuery.sizeOf(context)))),
+        const SizedBox(height: 10),
         _heading(context, text.privacyTitle),
         _paragraphs(context, [kIsWeb ? text.privacyWeb : text.privacy]),
         const SizedBox(height: 6),
